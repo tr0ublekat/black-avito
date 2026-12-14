@@ -1,0 +1,18 @@
+.ba-hidden { display: none !important; }
+.ba-actions {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin-top: 6px;
+}
+.ba-actions button {
+  padding: 3px 0;
+  border: none;
+  background: transparent;
+  color: #64748b;
+  font: 13px/1.4 system-ui, sans-serif;
+  cursor: pointer;
+}
+.ba-actions button:hover { color: #b42318; }

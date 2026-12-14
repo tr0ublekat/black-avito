@@ -1,0 +1,21 @@
+﻿<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<title>Black Avito</title>
+<style>
+  body { width: 320px; margin: 16px; font: 14px/1.4 system-ui; color: #18212b; }
+  h1 { font-size: 19px; }
+  h2 { font-size: 15px; margin: 16px 0 4px; }
+  section:empty::after { content: "Список пуст"; color: #64748b; }
+  div { display: flex; justify-content: space-between; align-items: center;
+        gap: 8px; padding: 6px 0; overflow-wrap: anywhere; }
+  button { cursor: pointer; border: 0; border-radius: 6px; padding: 6px 10px; }
+</style>
+<h1>Чёрный список</h1>
+<h2>Продавцы</h2>
+<section id="seller"></section>
+<h2>Объявления</h2>
+<section id="offer"></section>
+<p role="alert"></p>
+<script src="popup.js"></script>
+</html>

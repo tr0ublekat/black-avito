@@ -1,0 +1,35 @@
+# Local notes and agent instructions
+*.[mM][dD]
+!README.md
+*[Pp][Rr][Oo][Mm][Pp][Tt]*
+*[Ii][Nn][Ss][Tt][Rr][Uu][Cc][Tt][Ii][Oo][Nn]*
+.agents/
+.claude/
+.codex/
+.cursor/
+.github/agents/
+.cursorrules
+.windsurfrules
+.aider*
+*[Пп][Рр][Оо][Мм][Пп][Тт]*
+*[Ии][Нн][Сс][Тт][Рр][Уу][Кк][Цц]*
+/tools/check-sellers.cjs
+
+# Local environment and build output
+.env
+.env.*
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+*.log
+*.zip
+*.crx
+*.pem
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

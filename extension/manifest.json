@@ -1,0 +1,17 @@
+﻿{
+  "manifest_version": 3,
+  "name": "Black Avito",
+  "version": "0.1.0",
+  "description": "Локальный чёрный список продавцов и объявлений в выдаче Авито.",
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "Чёрный список",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [{
+    "run_at": "document_start",
+    "matches": ["https://www.avito.ru/*"],
+    "js": ["rules.js", "catalog.js"],
+    "css": ["catalog.css"]
+  }]
+}
